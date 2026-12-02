@@ -28,7 +28,7 @@
 
 ## _Training The Model_
 
-### The dataset `X_combined` and `y` are split into training and testing sets using train_test_split. 24% of the data is reserved for the test set using `test_size=0.24`. We chose `RandomForestRegressor` as the ML model. `GridSearchCV` is then used to find the best hyperparameters and uses `mean_squared_error` as the scoring system. After GridSearchCV finishes, the `best_model` (one with the lowest MSE) is selected. The best_model is then used to make predictions (`y_pred`) on the `X_test` data. The MSE is then used to calculate the difference between the actual `y_test` and the `y_pred` values to evaluate the model's performance. Finally, the m2cgen library is used to export the `best_model` into JavaScript code, allowing the model to be used in places where Python is not natively available.
+### The dataset `X_combined` and `y` are split into training and testing sets using train_test_split. 24% of the data is reserved for the test set using `test_size=0.24`. We chose `RandomForestRegressor` as the ML model. `GridSearchCV` is then used to find the best hyperparameters and uses `mean_squared_error` as the scoring system. After GridSearchCV finishes, the `best_model` (one with the lowest MSE) is selected. The best_model is then used to make predictions (`y_pred`) on the `X_test` data. The MSE is then used to calculate the difference between the actual `y_test` and the `y_pred` values to evaluate the model's performance. Finally, the m2cgen library is used to export the `best_model` into JavaScript code, allowing the model to be used in places where Python is not natively available; such as github sites.
 
 
 ## _Visit The Site Here:_

@@ -32,4 +32,4 @@
 
 
 ## _Visit The Site Here:_
-http://ghermyf-crypto.github.io/elo-prediect/
+https://ghermyf-crypto.github.io/elo-prediect/
